@@ -1,21 +1,21 @@
 ### Olá, eu sou o Ryan! 👋
 
-Sou estudante de Ciência da Computação na UNIP (Ribeirão Preto) e estou usando este espaço para registrar minha evolução na programação e organizar meus projetos de estudo.
+Sou estudante de Ciência da Computação na UNIP (Ribeirão Preto).
 
-Ainda estou dando meus primeiros passos com commits mais frequentes por aqui, então você vai encontrar tanto exercícios práticos quanto projetos que desenvolvo na faculdade e no tempo livre.
+Organizando por aqui meus projetos da graduação e estudos práticos em desenvolvimento e análise de dados.
 
 ---
 
-### 🛠️ Base que venho praticando
-- **Linguagens:** Java (básico) e Python (básico)
-- **Banco de Dados:** SQL e MySQL (básico)
-- **Ferramentas:** Git e GitHub (aprendendo no dia a dia)
+### 🛠️ Tecnologias e ferramentas
+- **Linguagens:** Python e Java
+- **Banco de Dados:** SQL e MySQL
+- **Versionamento:** Git e GitHub
 
 ---
 
 ### 📌 O que você vai encontrar por aqui
-- Projetos e exercícios da graduação em Ciência da Computação
-- Scripts e ferramentas simples que crio para resolver problemas do dia a dia (como organização de dados e análise de futebol)
+- Projetos desenvolvidos na graduação (como aplicações desktop, banco de dados e visão computacional)
+- Estudos e scripts em Python voltados à organização e análise de dados
 
 ---
 
